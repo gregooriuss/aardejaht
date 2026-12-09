@@ -1,0 +1,17 @@
+  /* style.css - mängu välimus */
+
+body {
+  font-family: system-ui, sans-serif;
+  text-align: center;
+  color: #ffffff;
+  background-color: #000000;
+}
+
+h1 {
+  color: #ddc763;
+  font-size: 32px;
+}
+
+#player {
+  font-size: 64px;
+}
