@@ -18,3 +18,10 @@ const map=[
 "#........#",
 "##########",
 ];
+
+for(let y=0;y<map.length;y++){
+    let row=map[y];
+    
+    for (let X=0;X<row.length;x++)
+        let title=row[x];
+}
